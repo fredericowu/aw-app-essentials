@@ -72,6 +72,10 @@ def install_python() -> str:
     return _run_script("install_python.sh")
 
 
+def install_pytest() -> str:
+    return _run_script("install_pytest.sh")
+
+
 def install_chromium_deps() -> str:
     return _run_script("install_chromium_deps.sh")
 
@@ -150,6 +154,7 @@ def install_all(terraform_version: str = "1.9.8", node_version: str = "lts", go_
         "nc": install_nc(),
         "perl": install_perl(),
         "python": install_python(),
+        "pytest": install_pytest(),
         "vim": install_vim(),
         "chromium-deps": install_chromium_deps(),
         "jq": install_jq(),
